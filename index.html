@@ -1,10 +1,15 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ja">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title><神経衰弱</title>
     <meta name="description" content="神経衰弱つくってみた" />
+
+    <!-------------------- 検索引っかからないための -------------------->
+    <meta name="robots" content="noindex, nofollow" />
+
+    <!-------------------- 各種読み込み -------------------->
     <link rel="stylesheet" href="css/ress.css" />
     <link rel="stylesheet" href="css/style.css" />
     <script type="module" src="js/script.js"></script>
@@ -12,17 +17,14 @@
     <!-------------------- 文字フォント -------------------->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Griffy&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Griffy&display=swap" rel="stylesheet" />
     <!-------------------- ファビコン -------------------->
-    <link rel="icon" type="imges/png" href="imges/favicon.png" />
+    <link rel="icon" type="imges/webp" href="imges/favicon.webp" />
   </head>
   <body>
     <!-------------------- オープニング -------------------->
     <div class="opening">
-      <img src="imges/opening.png" alt="HELLOWEEN MEMORY GAME" />
+      <img src="imges/opening.webp" alt="HELLOWEEN MEMORY GAME" />
     </div>
 
     <!-------------------- ゲーム画面 -------------------->
@@ -37,230 +39,100 @@
         <!-------------------- グリッド -------------------->
         <div class="card_area">
           <div class="card_grid">
+            <!----- おばけ ----->
             <div class="card" data-card="ghost">
-              <img
-                class="card_back"
-                src="imges/card_backdesign.jpg"
-                alt="カード裏面"
-              />
-              <img
-                class="card_front"
-                src="imges/card_ghost.jpg"
-                alt="カード表面おばけ"
-              />
+              <img class="card_back" src="imges/card_backdesign.webp" alt="カード裏面" />
+              <img class="card_front" src="imges/card_ghost.webp" alt="カード表面おばけ" />
             </div>
             <div class="card" data-card="ghost">
-              <img
-                class="card_back"
-                src="imges/card_backdesign.jpg"
-                alt="カード裏面"
-              />
-              <img
-                class="card_front"
-                src="imges/card_ghost.jpg"
-                alt="カード表面おばけ"
-              />
+              <img class="card_back" src="imges/card_backdesign.webp" alt="カード裏面" />
+              <img class="card_front" src="imges/card_ghost.webp" alt="カード表面おばけ" />
+            </div>
+            <!----- ヴァンパイア ----->
+            <div class="card" data-card="vanpaia">
+              <img class="card_back" src="imges/card_backdesign.webp" alt="カード裏面" />
+              <img class="card_front" src="imges/card_vanpaia.webp" alt="カード表面ヴァンパイア" />
             </div>
             <div class="card" data-card="vanpaia">
-              <img
-                class="card_back"
-                src="imges/card_backdesign.jpg"
-                alt="カード裏面"
-              />
-              <img
-                class="card_front"
-                src="imges/card_vanpaia.jpg"
-                alt="カード表面ヴァンパイア"
-              />
+              <img class="card_back" src="imges/card_backdesign.webp" alt="カード裏面" />
+              <img class="card_front" src="imges/card_vanpaia.webp" alt="カード表面ヴァンパイア" />
             </div>
-            <div class="card" data-card="vanpaia">
-              <img
-                class="card_back"
-                src="imges/card_backdesign.jpg"
-                alt="カード裏面"
-              />
-              <img
-                class="card_front"
-                src="imges/card_vanpaia.jpg"
-                alt="カード表面ヴァンパイア"
-              />
+            <!----- 魔女 ----->
+            <div class="card" data-card="witch">
+              <img class="card_back" src="imges/card_backdesign.webp" alt="カード裏面" />
+              <img class="card_front" src="imges/card_witch.webp" alt="カード表面魔女" />
             </div>
             <div class="card" data-card="witch">
-              <img
-                class="card_back"
-                src="imges/card_backdesign.jpg"
-                alt="カード裏面"
-              />
-              <img
-                class="card_front"
-                src="imges/card_witch.jpg"
-                alt="カード表面魔女"
-              />
+              <img class="card_back" src="imges/card_backdesign.webp" alt="カード裏面" />
+              <img class="card_front" src="imges/card_witch.webp" alt="カード表面魔女" />
             </div>
-            <div class="card" data-card="witch">
-              <img
-                class="card_back"
-                src="imges/card_backdesign.jpg"
-                alt="カード裏面"
-              />
-              <img
-                class="card_front"
-                src="imges/card_witch.jpg"
-                alt="カード表面魔女"
-              />
-            </div>
+            <!----- フランケンシュタイン ----->
             <div class="card" data-card="franken">
-              <img
-                class="card_back"
-                src="imges/card_backdesign.jpg"
-                alt="カード裏面"
-              />
+              <img class="card_back" src="imges/card_backdesign.webp" alt="カード裏面" />
               <img
                 class="card_front"
-                src="imges/card_franken.jpg"
+                src="imges/card_franken.webp"
                 alt="カード表面フランケンシュタイン"
               />
             </div>
             <div class="card" data-card="franken">
-              <img
-                class="card_back"
-                src="imges/card_backdesign.jpg"
-                alt="カード裏面"
-              />
+              <img class="card_back" src="imges/card_backdesign.webp" alt="カード裏面" />
               <img
                 class="card_front"
-                src="imges/card_franken.jpg"
+                src="imges/card_franken.webp"
                 alt="カード表面フランケンシュタイン"
               />
             </div>
+            <!----- お菓子 ----->
             <div class="card" data-card="candy">
-              <img
-                class="card_back"
-                src="imges/card_backdesign.jpg"
-                alt="カード裏面"
-              />
-              <img
-                class="card_front"
-                src="imges/card_candy.jpg"
-                alt="カード表面お菓子"
-              />
+              <img class="card_back" src="imges/card_backdesign.webp" alt="カード裏面" />
+              <img class="card_front" src="imges/card_candy.webp" alt="カード表面お菓子" />
             </div>
             <div class="card" data-card="candy">
-              <img
-                class="card_back"
-                src="imges/card_backdesign.jpg"
-                alt="カード裏面"
-              />
-              <img
-                class="card_front"
-                src="imges/card_candy.jpg"
-                alt="カード表面お菓子"
-              />
+              <img class="card_back" src="imges/card_backdesign.webp" alt="カード裏面" />
+              <img class="card_front" src="imges/card_candy.webp" alt="カード表面お菓子" />
+            </div>
+            <!----- 死神 ----->
+            <div class="card" data-card="death">
+              <img class="card_back" src="imges/card_backdesign.webp" alt="カード裏面" />
+              <img class="card_front" src="imges/card_death.webp" alt="カード表面死神" />
             </div>
             <div class="card" data-card="death">
-              <img
-                class="card_back"
-                src="imges/card_backdesign.jpg"
-                alt="カード裏面"
-              />
-              <img
-                class="card_front"
-                src="imges/card_death.jpg"
-                alt="カード表面死神"
-              />
+              <img class="card_back" src="imges/card_backdesign.webp" alt="カード裏面" />
+              <img class="card_front" src="imges/card_death.webp" alt="カード表面死神" />
             </div>
-            <div class="card" data-card="death">
-              <img
-                class="card_back"
-                src="imges/card_backdesign.jpg"
-                alt="カード裏面"
-              />
-              <img
-                class="card_front"
-                src="imges/card_death.jpg"
-                alt="カード表面死神"
-              />
+            <!----- ゾンビ ----->
+            <div class="card" data-card="zombie">
+              <img class="card_back" src="imges/card_backdesign.webp" alt="カード裏面" />
+              <img class="card_front" src="imges/card_zombie.webp" alt="カード表面ゾンビ" />
             </div>
             <div class="card" data-card="zombie">
-              <img
-                class="card_back"
-                src="imges/card_backdesign.jpg"
-                alt="カード裏面"
-              />
-              <img
-                class="card_front"
-                src="imges/card_zombie.jpg"
-                alt="カード表面ゾンビ"
-              />
+              <img class="card_back" src="imges/card_backdesign.webp" alt="カード裏面" />
+              <img class="card_front" src="imges/card_zombie.webp" alt="カード表面ゾンビ" />
             </div>
-            <div class="card" data-card="zombie">
-              <img
-                class="card_back"
-                src="imges/card_backdesign.jpg"
-                alt="カード裏面"
-              />
-              <img
-                class="card_front"
-                src="imges/card_zombie.jpg"
-                alt="カード表面ゾンビ"
-              />
+            <!----- ガイコツ ----->
+
+            <div class="card" data-card="skeleton">
+              <img class="card_back" src="imges/card_backdesign.webp" alt="カード裏面" />
+              <img class="card_front" src="imges/card_skeleton.webp" alt="カード表面ガイコツ" />
             </div>
             <div class="card" data-card="skeleton">
-              <img
-                class="card_back"
-                src="imges/card_backdesign.jpg"
-                alt="カード裏面"
-              />
-              <img
-                class="card_front"
-                src="imges/card_skeleton.jpg"
-                alt="カード表面ガイコツ"
-              />
+              <img class="card_back" src="imges/card_backdesign.webp" alt="カード裏面" />
+              <img class="card_front" src="imges/card_skeleton.webp" alt="カード表面ガイコツ" />
             </div>
-            <div class="card" data-card="skeleton">
-              <img
-                class="card_back"
-                src="imges/card_backdesign.jpg"
-                alt="カード裏面"
-              />
-              <img
-                class="card_front"
-                src="imges/card_skeleton.jpg"
-                alt="カード表面ガイコツ"
-              />
+            <!----- 狼男 ----->
+            <div class="card" data-card="wolf">
+              <img class="card_back" src="imges/card_backdesign.webp" alt="カード裏面" />
+              <img class="card_front" src="imges/card_wolf.webp" alt="カード表面狼男" />
             </div>
             <div class="card" data-card="wolf">
-              <img
-                class="card_back"
-                src="imges/card_backdesign.jpg"
-                alt="カード裏面"
-              />
-              <img
-                class="card_front"
-                src="imges/card_wolf.jpg"
-                alt="カード表面狼男"
-              />
-            </div>
-            <div class="card" data-card="wolf">
-              <img
-                class="card_back"
-                src="imges/card_backdesign.jpg"
-                alt="カード裏面"
-              />
-              <img
-                class="card_front"
-                src="imges/card_wolf.jpg"
-                alt="カード表面狼男"
-              />
+              <img class="card_back" src="imges/card_backdesign.webp" alt="カード裏面" />
+              <img class="card_front" src="imges/card_wolf.webp" alt="カード表面狼男" />
             </div>
           </div>
           <!-------------------- クリア表示 -------------------->
           <div class="clear_area" id="clear_area">
-            <img
-              id="clear_message"
-              src="imges/clear_message.png"
-              alt="クリアメッセージ"
-            />
+            <img id="clear_message" src="imges/clear_message.webp" alt="クリアメッセージ" />
           </div>
         </div>
 

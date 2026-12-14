@@ -11,7 +11,7 @@ html {
 }
 
 header {
-  font-family: "Griffy", system-ui;
+  font-family: 'Griffy', system-ui;
   line-height: 1.7;
 }
 
@@ -43,7 +43,7 @@ img {
   justify-content: center;
   align-items: center;
 
-  background-image: url(../imges/helloween_header_s.png);
+  background-image: url(../imges/helloween_header_s.webp);
   background-size: cover;
   background-position: center;
 }
@@ -55,7 +55,7 @@ img {
 /*------------------メイン------------------  */
 
 main {
-  background-image: url(../imges/main_cover.png);
+  background-image: url(../imges/main_cover.webp);
   background-repeat: repeat;
   background-size: cover;
   flex: 1;
@@ -81,9 +81,7 @@ main {
   aspect-ratio: 2 / 3;
   transform-style: preserve-3d;
   /* カードをめくるときのくるんと、登場時のふわっと感と */
-  transition:
-    opacity 0.3s ease,
-    transform 0.6s;
+  transition: opacity 0.3s ease, transform 0.6s;
 }
 
 .card img {
@@ -115,7 +113,7 @@ main {
   display: flex;
   justify-content: center;
   gap: 2rem;
-  font-family: "Griffy", system-ui;
+  font-family: 'Griffy', system-ui;
 }
 
 .game_buttons button {
@@ -198,7 +196,7 @@ footer {
 
 footer p {
   color: #fff;
-  font-family: "Griffy", system-ui;
+  font-family: 'Griffy', system-ui;
 }
 
 /*------------------オープニング------------------  */
