@@ -13,17 +13,12 @@
 
 /* ------------------全体レイアウト------------------ */
 
-* {
-  box-sizing: border-box;
-}
-
 html {
   font-size: 100%;
 }
 
 header {
   font-family: var(--game-font);
-  line-height: 1.7;
 }
 
 a {
@@ -32,6 +27,9 @@ a {
 
 img {
   max-width: 100%;
+
+  /* 画像の下にできる余分な余白を防ぐ */
+  display: block;
 }
 
 .game_container {
@@ -51,6 +49,7 @@ img {
 .page_header {
   width: 100%;
   aspect-ratio: 500/187;
+  line-height: 1.7;
 
   display: flex;
   justify-content: center;
@@ -69,8 +68,8 @@ img {
 
 main {
   background-image: url(../imges/main_cover.webp);
-  background-repeat: repeat;
   background-size: cover;
+  background-position: center;
   flex: 1;
   display: flex;
   flex-direction: column;
@@ -120,44 +119,36 @@ main {
   transform: rotateY(180deg);
 }
 
+/* カードの場所は確保したまま見えなくする */
+.card_hidden {
+  opacity: 0;
+}
+
 /*------------------ボタン------------------  */
 
 .game_buttons {
   display: flex;
   justify-content: center;
-  gap: 2rem;
+  gap: 4rem;
+  padding: 0 1rem 0.5rem;
   font-family: var(--game-font);
 }
 
 .game_buttons button {
-  display: inline;
   width: 8rem;
   padding: 0.8rem 0;
   font-size: 1.5rem;
   border-radius: 50%;
-  margin-bottom: 0.5rem;
-  margin-left: 1rem;
-  margin-right: 1rem;
-  cursor: pointer;
+  color: var(--white-color);
+  border: 3px solid var(--gold-color);
 }
 
 #start_button {
   background-color: var(--start-color);
-  color: var(--white-color);
-  border: 3px solid var(--gold-color);
 }
 
 #reset_button {
   background-color: var(--reset-color);
-  color: var(--white-color);
-  border: 3px solid var(--gold-color);
-}
-
-/*------------------ボタンの機能------------------  */
-
-/* カードの場所は確保したまま見えなくする */
-.card_hidden {
-  opacity: 0;
 }
 
 /*------------------クリアメッセージ------------------  */
@@ -166,8 +157,7 @@ main {
   /* clearFadeっていうアニメーションを0.8秒かけて動かす */
   animation: clearFade 0.8s ease;
 
-  width: 600px;
-  max-width: 90vw;
+  width: 100%;
 }
 
 /* アニメーションの動きの指定 */
@@ -186,8 +176,10 @@ main {
 .clear_area {
   display: none;
   position: absolute;
+  width: 90%;
+  max-width: 600px;
 
-  /* クリアの画像の左上をmainのど真ん中に持ってくる */
+  /* クリアの画像をカードエリアのど真ん中に持ってくる */
   top: 50%;
   left: 50%;
   /* 画像の横幅の半分を左へ、高さの半分を上へ */
@@ -203,14 +195,14 @@ main {
 /*------------------フッター------------------  */
 
 footer {
-  background-color: black;
+  background-color: var(--black-color);
+  color: var(--white-color);
   text-align: center;
 }
 
-footer p {
-  color: #fff;
+/* footer p {
   font-family: var(--game-font);
-}
+} */
 
 /*------------------オープニング------------------  */
 .opening {
@@ -218,11 +210,11 @@ footer p {
   inset: 0;
   z-index: 100;
 
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  /* display: flex; */
+  /* justify-content: center;
+  align-items: center; */
 
-  background-color: #000;
+  background-color: var(--black-color);
 
   transition: opacity 0.8s ease;
 }
@@ -233,6 +225,7 @@ footer p {
   object-fit: cover;
 }
 
+/* オープニングのフェードアウト */
 .opening_fade {
   opacity: 0;
 }
