@@ -44,6 +44,15 @@ img {
   flex-direction: column;
 }
 
+/* -----PC版----- */
+
+@media (min-width: 1024px) {
+  .game_container {
+    /* 最大横幅の制限を解除 */
+    max-width: none;
+  }
+}
+
 /*------------------ヘッダー------------------  */
 
 .page_header {
