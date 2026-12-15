@@ -1,5 +1,16 @@
 @charset "UTF-8";
 
+/* ------------------色まとめ------------------ */
+
+:root {
+  --start-color: #e7943d;
+  --reset-color: #8a63b8;
+  --gold-color: #d9a62e;
+  --white-color: #fff;
+  --black-color: #000;
+  --game-font: 'Griffy', system-ui;
+}
+
 /* ------------------全体レイアウト------------------ */
 
 * {
@@ -11,7 +22,7 @@ html {
 }
 
 header {
-  font-family: 'Griffy', system-ui;
+  font-family: var(--game-font);
   line-height: 1.7;
 }
 
@@ -115,7 +126,7 @@ main {
   display: flex;
   justify-content: center;
   gap: 2rem;
-  font-family: 'Griffy', system-ui;
+  font-family: var(--game-font);
 }
 
 .game_buttons button {
@@ -131,15 +142,15 @@ main {
 }
 
 #start_button {
-  background-color: #e7943d;
-  color: #fff;
-  border: 3px solid #d9a62e;
+  background-color: var(--start-color);
+  color: var(--white-color);
+  border: 3px solid var(--gold-color);
 }
 
 #reset_button {
-  background-color: #8a63b8;
-  color: #fff;
-  border: 3px solid #d9a62e;
+  background-color: var(--reset-color);
+  color: var(--white-color);
+  border: 3px solid var(--gold-color);
 }
 
 /*------------------ボタンの機能------------------  */
@@ -198,7 +209,7 @@ footer {
 
 footer p {
   color: #fff;
-  font-family: 'Griffy', system-ui;
+  font-family: var(--game-font);
 }
 
 /*------------------オープニング------------------  */
